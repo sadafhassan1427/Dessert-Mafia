@@ -1,0 +1,1075 @@
+*{
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    /* font-weight: 1000; */
+    /* font-family: 'Lobster Two', cursive; */
+    margin: 0;
+    padding: 0;
+}
+
+#menu-toggle{
+    display: none;
+}
+
+hr{
+    border: 0;
+    height: 1px;
+    margin: 0;
+    padding: 0;
+    color: #efbf04;
+    background: #efbf04;
+}
+
+header ul{
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: flex;
+    background-color: #1B1B1B;
+    justify-content: center;
+}
+
+header li a{
+    display: block;
+    padding: 0.5em 1em;
+    color: white;
+    text-align: none;
+    text-decoration: none;
+    border-radius: 1.5em;
+}
+
+header li a:hover{
+    background-color: #555;
+}
+
+#dessert-mafia{
+    display: flex;
+}
+
+header{
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+    background-color: #1B1B1B;
+    align-items: center;
+    padding: 0.1rem;
+
+}
+
+#dessert-mafia h3{
+    margin-left: 0.3em;
+}
+
+.nav-bar{
+    display: flex;
+    justify-content: center;
+}
+
+.fa-duotone{
+    color: rgb(249, 249, 207);
+    font-size: 1.6rem;
+    margin-right: 0.1em;
+    margin-left: 0.3em;
+    margin-top: 0.3em;
+}
+
+.btn{
+    margin: 0.3em;
+    margin-top: 0.6em;
+    margin-bottom: 0.6em;
+    border-radius: 2em;
+}
+
+.btn-outline-secondary{
+    color: #9b7254;                                        
+    border-color: #9b7254;
+}
+
+.btn-secondary{
+    background-color: #6f4e37;
+    color: white;
+    font-weight: 500;
+}
+
+.nav-bar label{
+    display: none;
+}
+
+
+.fa-bars{
+    font-size: 2rem;
+    color: white;
+}
+
+.search{
+    color: white;
+    border: 0.1em solid #fff;
+    border-radius: 1em;
+    padding: 0.3em;
+    display: flex;
+}
+
+.search input{
+    background: none;
+    border: none;
+    color: white;
+    outline: none;
+}
+
+#menu{
+    display: none;
+}
+
+.search:hover{
+    background: #363636;
+}
+
+.fa-magnifying-glass{
+    margin-top: 0.25em;
+    font-size: 1.2rem;
+    margin-right: 0.1em;
+}   
+
+aside img{
+    /* height: 40.78rem; */
+    height: 40.78rem
+}
+
+main{
+    background-color: #000000;
+    display: flex;
+}
+
+#first-child{
+    color: #fff;
+    margin-top:2em;
+}
+
+main h1{
+    color: #ccba73;
+    font-size: 3.5em;
+}
+
+main div p{
+    margin-top: 2em;
+    margin-left: 0.5em;
+    color: #c0c0c0;
+}
+
+main div ul{
+    margin: 0;
+    padding: 0;
+    margin-top: 4em;
+    list-style: none;
+    display: flex;
+    justify-content: left;
+}
+
+.about-us{
+    background-color: #000000;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    padding: 2em;
+    height: 45.78rem;
+    background-image: url(/MEDIA/bachalo.jpeg);
+    background-repeat: no-repeat;
+    background-size: 100% 50em;
+}
+
+
+
+.about-us span h2{
+    font-size: 3.5em;
+    display: flex;
+    margin-right: 0.3em;
+    align-items: first baseline;
+    margin-top: 1em;
+}
+
+.about-us div div p{
+    margin-top:3em;
+
+    color: #c0c0c0;
+}
+
+
+.products{
+    background-color: #000000;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    padding: 2em;
+    height: 45.78rem;
+}
+
+#line{
+    background-color: #ccba73;
+    height: 1px;
+    width: 5em;
+    margin-top: 0.5em;
+    border-radius: 1em;
+}
+
+.products p{
+    margin-top:3em;
+    color: #c0c0c0;
+}
+
+
+.fa-star{
+    color: #efbf04;
+}
+
+.three-cards{
+    
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 2em;
+    gap: 1rem;
+}
+
+#card01{
+    background-image: url(/MEDIA/card01.jpg);
+}
+
+#card02{
+    background-image: url(/MEDIA/card02.jpg);
+}
+
+#card03{
+    background-image: url(/MEDIA/card03.jpg);
+}
+
+.cards {
+    background-size: 22em 18em; /* Better scaling for background images */
+    background-repeat: no-repeat;
+    height: 29em;
+    width: 22em;
+    background-color: #72543f;
+    border-radius: 1.5em;
+    padding-left: 0.2em;
+    border: #ccba73 0.1em solid;
+    flex-shrink: 0; /* Prevent shrinking */
+}
+
+.cards:hover {
+    box-shadow: #c0c0c0 0.4em 0.6em 1em;
+    transform: scale(1.05);
+    animation: hoverEffect 0.1s ease-in-out;
+}
+
+.card-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    height: 100%;
+    color: white;
+    margin-left: 0.5em;
+}
+
+.card-content h3 {
+    color: #fff;
+    font-weight: 200;
+    font-size: 2em;
+    margin-bottom: 0;
+}
+
+.card-content p {
+    color: #c0c0c0;
+    margin-bottom: 2em;
+    margin-top: 1em;
+}
+
+.price-ratings {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    height: 0.5em;
+    margin-bottom: 3em;
+    padding-right: 0.5em;
+}
+
+.review-page {
+    display: flex;
+    flex-direction: column;
+    background-color: #000000;
+}
+
+.reviews {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    background-color: #000000;
+    gap: 2rem; /* Add gap for better spacing */
+    align-items: center; /* Center align for balance */
+}
+
+.reviews img {
+    height: 40em;
+    width: 30em;
+    object-fit: cover; /* Ensure image scales without distortion */
+}
+
+.review {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 2em;
+    max-width: 300px; /* Limit width for readability */
+}
+
+.review div {
+    margin-top: 4em;
+}
+
+.review p {
+    color: #c0c0c0;
+    font-size: 1.2em;
+    font-style: italic;
+    line-height: 1.5; /* Improve readability */
+}
+
+.review h3 {
+    color: #9b7254;
+    margin-top: 0.5em;
+}
+
+.review-page span {
+    display: flex;
+    justify-content: center;
+}
+
+.review-page span h2 {
+    font-size: 3.5em;
+    margin-right: 0.3em;
+    margin-top: 1em;
+}
+
+#author {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 0;
+}
+
+footer{
+    background-color: #1B1B1B;
+    color: white;
+    padding: 2em;
+    padding-left: 0;
+    padding-right: 0;
+}
+
+
+
+.bulletin{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 1.2em;
+}
+
+.bulletin p{
+    color: #c0c0c0;
+    padding-top: 1em;
+    margin-bottom: 0;
+    padding-bottom: 0.5em
+}
+.bulletin input{
+    padding: 0.5em;
+    border-radius: 1em;
+    border: none;
+    outline: none;
+    height: 3em;
+    width: 15em;
+}
+
+.bulletin button{
+    height:3.2em;
+    border-radius: 1em;
+}
+
+.foot-content{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    margin-top: 2em;
+    
+}
+
+
+.foot-content-division ul li{
+    list-style: none;
+    color: #c0c0c0;
+    padding-top: 5px;
+}
+
+.foot-content-division ul li:hover{
+    color: #efbf04;
+    cursor: pointer;
+}
+
+.foot-content-division{
+    display: flex;
+    flex-direction: column;
+
+}
+
+.contact{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 2em;
+    margin-bottom: 1em;
+    background-color: #9b7254;
+}
+
+.contact h3{
+    color: white;
+    padding-top: 1em;
+    font-weight: bold;
+}
+
+.contact-icons{
+    padding-top: 8px;
+    padding-bottom: 1em;
+}
+
+.fa-brands{
+    padding: 8px;
+    margin-right: 0.2em;
+}
+
+.fa-brands:hover{
+    color: #efbf04;
+    cursor: pointer;
+}
+
+.copyright{
+    display: flex;
+    justify-content: center;
+    padding-top: 1em;
+}
+aside img, .reviews img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* ============================= */
+/* RESPONSIVE DESIGN */
+/* ============================= */
+
+/* @media screen and (max-width: 1005px){
+    .search{
+        display: none;
+    }
+    main aside img{
+        height: 30rem;
+    }
+    main div{
+        margin-bottom: 3rem;
+    }
+}
+
+
+
+@media screen and (max-width: 850px){
+    .papa{
+        display: flex;
+        height: 3em;
+        flex-direction: column;
+        align-items: flex-start;
+        justify-content: flex-start; 
+    }
+    .search input{
+        display: none;
+    }
+    .search{
+        display: none;
+    }
+    main{
+        display: flex;
+        flex-direction: row;
+        width: 100%;
+        align-items: center;
+    }
+    .three-cards{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    .reviews{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    .nav-bar{
+        display:flex;
+        flex-direction: row;
+        justify-content: space-between;
+    }
+    #menu:checked ~ .items {
+      max-height: 500px;
+    }
+    #menu:checked ~ .logo label::before {
+      content: "close";
+    }
+    input{
+        display: none;
+        visibility: hidden;
+    }
+
+    .toggle{
+        position: absolute;
+        height: 30px;
+        width: 30px;
+        top: 0.6em;
+        right:0.9em;
+        z-index: 1;
+        cursor: pointer;
+        border-radius: 2px;
+        background: transparent;
+        box-shadow: 0 0 10px rgba(0,0,0,0.3);
+    }
+    .slide li a{
+        color: #fff;
+        font-weight: bolder;
+    }
+
+    .slide li a:hover{
+        background-color: grey;
+
+    }
+
+    .toggle .common{
+        position: absolute;
+        height: 3px;
+        width: 20px;
+        background-color: #fff;
+        border-radius: 50px;
+        transition: 0.3s ease;
+    }
+
+    .toggle .top-line{
+        top: 30%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+    }
+
+    .toggle .middle-line{
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+    }
+
+    .toggle .bottom-line{
+        top: 70%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+    }
+    .slide{
+        display: flex;
+        flex-direction: column;
+        height: 29.5em;
+        width: 18vh;
+        right: 0;
+        position: absolute;
+        background-color: rgb(40, 38, 38);
+        transition: 0.5s ease;
+        transform: translateX(180px);
+        border-top-left-radius: 1em;
+        border-bottom-left-radius: 1em;
+    }
+
+    #header-buttons{
+        display: none;
+    }
+
+
+    input:checked ~ .toggle{
+        background-color: transparent;
+        
+    }
+
+    input:checked ~ .toggle .top-line{
+        left: 2px;
+        top: 14px;
+        width: 25px;
+        background-color: #fff;
+        transform: rotate(45deg);
+    }
+
+    input:checked ~ .toggle .bottom-line{
+        left: 2px;
+        top: 14px;
+        width: 25px;
+        transform: rotate(-45deg);
+    }
+
+    input:checked ~ .toggle .middle-line{
+        opacity: 0;
+        transform: translateX(20px);
+    }
+    input:checked ~ .slide{
+        transform: translateX(0);
+        box-shadow: 0 0 15px rgba(0,0,0,0.5);
+    }
+
+    main aside img{
+        height: 18em;
+    }
+    main div{
+        font-size: small;
+    }
+    main div ul{
+        margin-bottom: 2em;
+    }
+}
+
+
+@media screen and (max-width: 650px){
+    main aside img{
+        height: 15em;
+    }
+    main h1{
+        font-size: 300%;
+    }
+    .slide{
+        height: 40em;
+    }
+}
+
+
+@media screen and (max-width: 560px){
+    main aside img{
+        height: 12em;
+    }
+    main h1{
+        font-size: 200%;
+    }
+    .btn{
+        font-size: small;
+    }
+    .slide{
+        height: 27em;
+    }
+}
+
+@media screen and (max-width: 450px){
+    main aside img{
+        height: 10em;
+    }
+    main h1{
+        font-size: 150%;
+    }
+    .slide{
+        height: 25em;
+    }
+}
+
+@media screen and (max-width: 405px){
+    main aside img{
+        height: 8em;
+    }
+    main h1{
+        font-size: 120%;
+    }
+    main ul {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .slide{
+        height: 26.5em;
+    }
+} */
+
+
+/* ============================= */
+/* RESPONSIVE DESIGN */
+/* ============================= */
+
+@media screen and (max-width: 1200px) { /* New breakpoint for large tablets/desktops */
+    .three-cards {
+        justify-content: center;
+        gap: 2rem;
+    }
+    .cards {
+        width: 18em;
+        height: 25em;
+    }
+    .reviews img {
+        height: 35em;
+        width: 25em;
+    }
+}
+
+@media screen and (max-width: 1005px) {
+    .search {
+        display: none;
+    }
+    main aside img {
+        height: 30rem;
+    }
+    main div {
+        margin-bottom: 3rem;
+    }
+    .cards {
+        width: 16em;
+        height: 23em;
+        margin-right: 2em; /* Reduce margin */
+    }
+    .reviews img {
+        height: 30em;
+        width: 20em;
+    }
+    .review p {
+        font-size: 1.1em;
+    }
+}
+
+@media screen and (max-width: 850px){
+    .papa{
+        display: flex;
+        height: 3em;
+        flex-direction: column;
+        align-items: flex-start;
+        justify-content: flex-start; 
+    }
+    .search input{
+        display: none;
+    }
+    .search{
+        display: none;
+    }
+    main{
+        display: flex;
+        flex-direction: row;
+        width: 100%;
+        align-items: center;
+    }
+    .three-cards{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 2rem; /* Add gap for better spacing */
+    }
+    .reviews{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    .nav-bar{
+        display:flex;
+        flex-direction: row;
+        justify-content: space-between;
+    }
+    #menu:checked ~ .items {
+      max-height: 500px;
+    }
+    #menu:checked ~ .logo label::before {
+      content: "close";
+    }
+    input{
+        display: none;
+        visibility: hidden;
+    }
+
+    .toggle{
+        position: absolute;
+        height: 30px;
+        width: 30px;
+        top: 0.6em;
+        right:0.9em;
+        z-index: 1001; /* Higher z-index to stay above backdrop */
+        cursor: pointer;
+        border-radius: 2px;
+        background: transparent;
+        box-shadow: 0 0 10px rgba(0,0,0,0.3);
+    }
+    .slide li a{
+        color: #fff;
+        font-weight: bolder;
+    }
+
+    .slide li a:hover{
+        background-color: grey;
+    }
+
+    .toggle .common{
+        position: absolute;
+        height: 3px;
+        width: 20px;
+        background-color: #fff;
+        border-radius: 50px;
+        transition: 0.3s ease;
+    }
+
+    .toggle .top-line{
+        top: 30%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+    }
+
+    .toggle .middle-line{
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+    }
+
+    .toggle .bottom-line{
+        top: 70%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+    }
+    .slide{
+        display: flex;
+        flex-direction: column;
+        height: 100vh; /* Full viewport height for responsiveness */
+        width: 250px; /* Fixed width for consistency; adjust as needed */
+        right: 0;
+        position: absolute;
+        background-color: rgb(40, 38, 38);
+        transition: 0.5s ease;
+        transform: translateX(250px); /* Matches the width */
+        border-top-left-radius: 1em;
+        border-bottom-left-radius: 1em;
+        z-index: 1000;
+        padding-top: 4em; /* Space for toggle button */
+    }
+
+    #header-buttons{
+        display: none;
+    }
+
+    /* Backdrop for menu */
+    .menu-backdrop {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100vw;
+        height: 100vh;
+        background-color: rgba(0, 0, 0, 0.5);
+        z-index: 999; /* Below menu but above content */
+        opacity: 0;
+        visibility: hidden;
+        transition: opacity 0.3s ease, visibility 0.3s ease;
+    }
+
+    input:checked ~ .menu-backdrop {
+        opacity: 1;
+        visibility: visible;
+    }
+
+    input:checked ~ .toggle{
+        background-color: transparent;
+    }
+
+    input:checked ~ .toggle .top-line{
+        left: 2px;
+        top: 14px;
+        width: 25px;
+        background-color: #fff;
+        transform: rotate(45deg);
+    }
+
+    input:checked ~ .toggle .bottom-line{
+        left: 2px;
+        top: 14px;
+        width: 25px;
+        transform: rotate(-45deg);
+    }
+
+    input:checked ~ .toggle .middle-line{
+        opacity: 0;
+        transform: translateX(20px);
+    }
+    input:checked ~ .slide{
+        transform: translateX(0);
+        box-shadow: 0 0 15px rgba(0,0,0,0.5);
+    }
+
+    main aside img{
+        height: 18em;
+    }
+    main div{
+        font-size: small;
+    }
+    main div ul{
+        margin-bottom: 2em;
+    }
+    .cards {
+        width: 90vw; /* Fluid width for mobile */
+        height: 20em; /* Reduced height */
+        margin-right: 0; /* Remove margin */
+        max-width: 400px; /* Cap max width */
+    }
+    .reviews {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 2rem;
+    }
+    .reviews img {
+        height: 20em; /* Smaller on mobile */
+        width: 90vw;
+        max-width: 300px;
+        order: -1; /* Move image to top in column layout */
+    }
+    .review {
+        padding: 1em;
+        max-width: 90vw;
+    }
+    .review p {
+        font-size: 1em;
+    }
+}
+
+@media screen and (max-width: 650px){
+    main aside img{
+        height: 15em;
+    }
+    main h1{
+        font-size: 300%;
+    }
+    .slide{
+        width: 200px; /* Slightly narrower on very small screens */
+        transform: translateX(200px);
+    }
+    .cards {
+        width: 85vw;
+        height: 18em;
+    }
+    .reviews img {
+        height: 15em;
+        width: 85vw;
+    }
+    .review p {
+        font-size: 0.9em;
+    }
+    input:checked ~ .slide{
+        transform: translateX(0);
+    }
+}
+
+@media screen and (max-width: 560px){
+    main aside img{
+        height: 12em;
+    }
+    main h1{
+        font-size: 200%;
+    }
+    .btn{
+        font-size: small;
+    }
+    .slide{
+        width: 180px; /* Even narrower if needed */
+        transform: translateX(180px);
+    }
+    .cards {
+        width: 80vw;
+        height: 16em;
+    }
+    .reviews {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        gap: 1.5rem; /* Reduce gap for smaller screens */
+    }
+    .reviews img {
+        height: 20em;
+        width: 80vw;
+        display: none;
+    }
+    #review02{
+        display: none;
+    }
+    .review p {
+        font-size: 0.8em;
+    }
+    input:checked ~ .slide{
+        transform: translateX(0);
+    }
+    .contact-info{
+        display: none;
+    }
+    #card03{
+        display: none;
+    }
+    #card02{
+        margin-bottom: 2em;
+    }
+    hr{
+        display: none;
+    }
+    .review-page{
+        padding-top: 3em;
+    }
+
+}
+
+@media screen and (max-width: 450px){
+    main aside img{
+        height: 10em;
+    }
+    main h1{
+        font-size: 150%;
+    }
+    .slide{
+        width: 160px;
+        transform: translateX(160px);
+    }
+    .cards {
+        width: 75vw;
+        height: 14em;
+    }
+    .reviews img {
+        height: 10em;
+        width: 75vw;
+    }
+    .review p {
+        font-size: 0.7em;
+    }
+    input:checked ~ .slide{
+        transform: translateX(0);
+    }
+}
+
+@media screen and (max-width: 405px){
+    main aside img{
+        height: 8em;
+    }
+    main h1{
+        font-size: 120%;
+    }
+    main ul {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .slide{
+        width: 140px;
+        transform: translateX(140px);
+    }
+    .cards {
+        width: 70vw;
+        height: 12em;
+    }
+    .reviews img {
+        height: 8em;
+        width: 70vw;
+    }
+    .review p {
+        font-size: 0.6em;
+    }
+    input:checked ~ .slide{
+        transform: translateX(0);
+    }
+}
+
+
+
+
+
+
+
+
